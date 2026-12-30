@@ -1,50 +1,186 @@
-<!doctype html>
-<html lang="hi">
- <head>
- <meta charset="utf-8" />
- <meta name="viewport" content="width=device-width,initial-scale=1" />
- <title>Trade with Munaf</title>
 
- <style>
-    :root { --gold: #d4af37; }
-    *{ box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
-      background: #060608;
-      color: #f5f5f5; text-align: center; }
-    .wrap{max-width: 900px;
-      margin: 0 auto; padding: 28px 16px;}
-    .card{background:#0b0b0d;
-      border:1px solid #1f1f26; border-radius: 20px;
-      padding: 22px;}
-    .logo{width: 110px;
-      height:auto;
-      margin: 0 auto 12px;}
-    h1{font-size: 28px; margin: 8px 0 6px;}
-    .sub{color:#b9b9c7; margin:0 0 16px;}
-    .btn{display:inline-block;
-      padding: 12px 18px;
-      border-radius: 999px;
-      font-weight:700;
-      color:#060608;
-      background: var(--gold);
-      text-decoration:none;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trade With Munaf</title>
+
+<style>
+* {
+  box-sizing: border-box;
 }
-    .frame{margin-top:18px; border-radius:16px; overflow:hidden; border:1px solid #1f1f26;}
-    .frame img{width:100%; display:block;}
-  </style>
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 25px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #b8860b, #f5d46b, #a87508);
+  color: white;
+}
+
+.card {
+  width: 100%;
+  max-width: 480px;
+  padding: 35px 22px 28px;
+  text-align: center;
+  background: linear-gradient(145deg, #111a16, #030806);
+  border: 1px solid #d9b64e;
+  border-radius: 28px;
+  box-shadow: 0 15px 45px rgba(0,0,0,0.4);
+}
+
+.line {
+  width: 65px;
+  height: 3px;
+  margin: 0 auto 22px;
+  background: #e6c45b;
+  border-radius: 10px;
+}
+
+.profile {
+  width: 118px;
+  height: 118px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #e7c65c;
+  margin-bottom: 17px;
+}
+
+.tag {
+  color: #e8ce77;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+h1 {
+  font-size: 34px;
+  line-height: 1.15;
+  margin: 8px 0 16px;
+  font-weight: 900;
+}
+
+h1 span {
+  color: #e9c65d;
+}
+
+.sub {
+  color: #f1e8c9;
+  font-size: 19px;
+  font-weight: bold;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.feature {
+  text-align: left;
+  padding: 14px;
+  margin: 10px 0;
+  border: 1px solid #26352d;
+  border-radius: 13px;
+  background: #14231b;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.star {
+  color: #e9c65d;
+  margin-right: 9px;
+}
+
+.telegram {
+  display: block;
+  margin-top: 22px;
+  padding: 17px 12px;
+  background: linear-gradient(90deg, #e8c45c, #f4d77d);
+  color: #11150d;
+  text-decoration: none;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.disclaimer {
+  color: #a9b3aa;
+  font-size: 10px;
+  line-height: 1.6;
+  margin-top: 22px;
+  border-top: 1px solid #26352d;
+  padding-top: 14px;
+}
+
+.credit {
+  color: #e8c45c;
+  font-size: 12px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+</style>
 </head>
- <body>
-  <div class="wrap">
-    <div class="card"> <img class="logo" src="IMG-20261230-WA0003.jpg" alt="Golden Bull Logo" />
-    <h1>TRADE WITH MUNAF</h1>
-    <p class="sub">Crypto Trading Education</p>
-    <img src="IMG-20261230-WA0004.jpg" alt="Munaf Photo" />
-    <p style="margin:14px 0 16px;">
-      Stock market education • Daily updates </p>
-    <a class="btn" href="https://t.me/+DWjgDHN8yac0NDRl">JOIN TELEGRAM</a>
+
+<body>
+
+<div class="card">
+
+  <div class="line"></div>
+
+  <img class="profile"
+  src="IMG-20261230-WA0004.jpg"
+  alt="Munaf Photo">
+
+  <div class="tag">
+    KNOWLEDGE • DISCIPLINE • COMMUNITY
   </div>
+
+  <h1>
+    TRADE WITH<br>
+    <span>MUNAAF</span>
+  </h1>
+
+  <div class="line"></div>
+
+  <p class="sub">
+    Learn the market with knowledge,
+    patience and understanding
+  </p>
+
+  <div class="feature">
+    <span class="star">✦</span>
+    Stock Market Education & Awareness
   </div>
-  </body>
-</ html>
+
+  <div class="feature">
+    <span class="star">✦</span>
+    Daily Market Insights
+  </div>
+
+  <div class="feature">
+    <span class="star">✦</span>
+    Risk Management & Market Knowledge
+  </div>
+
+  <a class="telegram"
+  href="https://t.me/+DWjgDHN8yac0NDRl"
+  target="_blank">
+    ✈ JOIN TELEGRAM CHANNEL FREE
+  </a>
+
+  <div class="disclaimer">
+    Educational purposes only. Not investment advice.
+    Financial markets involve risk. No guaranteed returns.
+  </div>
+
+  <div class="credit">
+    by Anurag meena
+  </div>
+
+</div>
+
+</body>
+</html>
